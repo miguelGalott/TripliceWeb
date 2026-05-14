@@ -4,10 +4,60 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Triplice Web</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    
-<h1> Inicio do projeto Triplice Web</h1>
+
+<h1>Cadastro</h1>
+
+<form>
+
+    <label for="usu">Usuário:</label>
+    <input type="text" name="usuario" id="usu" placeholder="Digite seu nome">
+
+    <label for="senha">Senha:</label>
+    <input type="password" name="senha" id="senha" placeholder="Digite sua senha">
+
+    <label for="em">Email:</label>
+    <input type="email" name="email" id="em" placeholder="Digite seu email">
+
+    <label for="foto">Foto de Perfil:</label>
+    <input type="file" id="foto" accept="image/png">
+
+    <p>Turno:</p>
+    <label>
+        <input name="turno" type="radio" value="matutino"> Matutino
+    </label>
+    <label>
+        <input name="turno" type="radio" value="vespertino"> Vespertino
+    </label>
+    <label>
+        <input name="turno" type="radio" value="noturno"> Noturno
+    </label>
+
+    <br><br>
+
+
+    <label for="lembrar">Lembrar-me
+        <input id="lembrar" type="checkbox"/>
+    </label>
+
+    <label for="Nascimento">Nascimento</label>
+        <input id="Nascimento" type="date"/>
+
+    <label for="corFavorita">Cor favorita:</label>
+    <input id="corFavorita" type="color"/>
+
+    <label for="reset">Apagar tudo:</label>
+    <input id="reset" type="reset"/>
+
+    <br><br>
+
+    <button type="submit">Cadastrar</button>
+
+</form>
+
+<script src="script.js"></script>
 
 </body>
 </html>
