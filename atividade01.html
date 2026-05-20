@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="Atividade01.style.css">
+</head>
+<body>
+
+<form id="formulario">
+    <div style="text-align: center; "id="divisao">
+
+        <label for="nome">Nome completo:</label>
+        <input type="text" name="nome" id="nome" placeholder="Digite seu nome">
+        <br>
+
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" placeholder="Digite seu email">
+        <br>
+
+        <label for="senha">Senha:</label>
+        <input type="password" name="senha" id="senha" placeholder="Digite sua senha">
+        <br>
+
+        <label for="idade">Sua idade:</label>
+        <input type="number" name="idade" id="idade" placeholder="Digite sua idade">
+        <br>
+
+        <label for="dataNascimento">Sua data de nascimento:</label>
+        <input type="date" name="dataNascimento" id="dataNascimento">
+        <br>
+
+        <p>Sexo:</p>
+        <label><input name="sexo" type="radio" value="Feminino"> Feminino</label>
+        <label><input name="sexo" type="radio" value="Masculino"> Masculino</label>
+        <label><input name="sexo" type="radio" value="Outro"> Outro</label>
+
+        <br>
+
+        <p>Turno:</p>
+        <label><input type="checkbox" name="turno" value="1"> Matutino</label>
+        <label><input type="checkbox" name="turno" value="2"> Vespertino</label>
+        <label><input type="checkbox" name="turno" value="3"> Noturno</label>
+
+        <br>
+
+        <label for="corFavorita">Cor em destaque:</label>
+        <input type="color" name="cor" id="corFavorita">
+
+        <br><br>
+
+        <button type="submit">Enviar</button>
+
+    </div>
+</form>
+<script src="atividade01.html.js"></script>
+</body>
+</html>

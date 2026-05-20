@@ -10,7 +10,7 @@
 
 <h1>Cadastro</h1>
 
-<form>
+<form id="~formularo">
 
     <label for="usu">Usuário:</label>
     <input type="text" name="usuario" id="usu" placeholder="Digite seu nome">
@@ -26,13 +26,10 @@
 
     <p>Turno:</p>
     <label>
-        <input name="turno" type="radio" value="matutino"> Matutino
-    </label>
-    <label>
-        <input name="turno" type="radio" value="vespertino"> Vespertino
-    </label>
-    <label>
-        <input name="turno" type="radio" value="noturno"> Noturno
+        <input type="checkbox" name="turno" value="1"> Mautino<br>
+        <input type="checkbox" name="turno" value="2"> Vespertino<br>
+        <input type="checkbox" name="turno" value="3"> Noturno<br>
+
     </label>
 
     <br><br>
@@ -57,7 +54,7 @@
 
 </form>
 
-<script src="script.js"></script>
+<script src="atividade01.html.js"></script>
 
 </body>
 </html>
